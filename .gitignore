@@ -1,0 +1,16 @@
+node_modules
+dist
+.next
+.env
+.env.local
+*.log
+.DS_Store
+coverage
+test-results
+.turbo
+
+# Accomplish - external submodule (excluded from repo)
+accomplish/
+
+# OpenCode binaries (too large for GitHub)
+packages/ai-worker/binaries/
